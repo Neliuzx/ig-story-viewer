@@ -1,0 +1,20 @@
+{
+  "reels": {
+    "528817151": {
+      "id": "528817151",
+      "items": [
+        {
+          "pk": "3512345678901234567",
+          "media_type": 1,
+          "taken_at": 1766070000,
+          "image_versions2": {
+            "candidates": [
+              { "url": "https://scontent.cdninstagram.com/v/fake-photo-1080.jpg", "width": 1080, "height": 1920 }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "status": "ok"
+}
