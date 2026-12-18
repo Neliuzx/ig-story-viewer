@@ -49,4 +49,5 @@ export const config = {
     csrfToken: cookies.csrfToken,
 }
 
+
 console.log('[config] Cookies loaded')

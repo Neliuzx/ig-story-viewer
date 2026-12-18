@@ -20,4 +20,4 @@ export type Failed = {
     errMessage:string   
 }
 
-export type StoryStatus = Failed | Success
+export type Status = Failed | Success

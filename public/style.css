@@ -1,0 +1,79 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, sans-serif;
+    background: #0b0b0b;
+    color: #f2f2f2;
+}
+
+main {
+    max-width: 420px;
+    margin: 0 auto;
+    padding: 32px 16px;
+}
+
+h1 {
+    font-size: 20px;
+    margin: 0 0 16px;
+}
+
+form {
+    display: flex;
+    gap: 8px;
+}
+
+input {
+    flex: 1;
+    padding: 10px 12px;
+    border: 1px solid #333;
+    border-radius: 8px;
+    background: #161616;
+    color: inherit;
+    font-size: 15px;
+}
+
+button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    background: #f2f2f2;
+    color: #0b0b0b;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#status {
+    min-height: 20px;
+    color: #9a9a9a;
+    font-size: 14px;
+}
+
+#stories {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+#stories li {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.time {
+    font-size: 12px;
+    color: #9a9a9a;
+}
+
+#stories img,
+#stories video {
+    width: 100%;
+    border-radius: 12px;
+    background: #161616;
+}
